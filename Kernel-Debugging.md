@@ -1,23 +1,3 @@
-- [Linux Kernel Debugging](#linux-kernel-debugging)
-  - [Step 1 : Getting and understanding the logs](#step-1--getting-and-understanding-the-logs)
-    - [Debugging by printing](#debugging-by-printing)
-    - [syslog](#syslog)
-    - [Probing the system](#probing-the-system)
-    - [Git Bisect](#git-bisect)
-    - [OOPs Debugging](#oops-debugging)
-    - [References](#references)
-  - [Step 2 : Debugging with GDB and QEMU/libvirt](#step-2--debugging-with-gdb-and-qemulibvirt)
-    - [Building the Kernel for GDB Debugging](#building-the-kernel-for-gdb-debugging)
-    - [Starting QEMU and Running VM](#starting-qemu-and-running-vm)
-    - [Linux Provided GDB Helpers](#linux-provided-gdb-helpers)
-    - [QEMU Advanced Options](#qemu-advanced-options)
-    - [References](#references-1)
-  - [Extras](#extras)
-    - [Hung Kernel](#hung-kernel)
-    - [Memory Leaks in Userspace : Valgrind](#memory-leaks-in-userspace--valgrind)
-    - [Debugging with Syzkaller](#debugging-with-syzkaller)
-    - [Debugging with KDB](#debugging-with-kdb)
-
 # Linux Kernel Debugging
 
 ## Step 1 : Getting and understanding the logs
