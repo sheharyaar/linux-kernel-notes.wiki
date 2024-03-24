@@ -1,15 +1,9 @@
-- [Linux Kernel](#linux-kernel)
-  - [Subsystems selected](#subsystems-selected)
-  - [Notes](#notes)
-  - [Extras](#extras)
-  - [Readings](#readings)
-
 # Linux Kernel
 
 ## Subsystems selected
 
-1. ?
-2. ?
+1. TBD
+2. TBD
 
 ## Notes
 
