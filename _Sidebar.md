@@ -1,7 +1,7 @@
 - [Debugging](./Kernel-Debugging)
   - [Step 1 : Getting and understanding the logs](./Kernel-Debugging#step-1--getting-and-understanding-the-logs)
   - [Step 2 : Debugging with GDB and QEMU/libvirt](./Kernel-Debugging#step-2--debugging-with-gdb-and-qemulibvirt)
-  - [Extra : Debugging with Syzkaller](./Kernel-Debugging#extra--debugging-with-syzkaller)
+  - [Extras](./Kernel-Debugging#extras)
 - [Finding Bugs](./finding-bugs.md)
 - [Event tracing](./tracing.md)
 - [Kernel Core APIs and Concepts](./core-apis.md) (*TODO*)
