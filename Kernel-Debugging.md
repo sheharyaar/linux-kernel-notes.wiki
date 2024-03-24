@@ -1,5 +1,3 @@
-# Linux Kernel Debugging
-
 ## Step 1 : Getting and understanding the logs
 
 ### Debugging by printing
